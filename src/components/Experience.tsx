@@ -3,20 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Building2, Calendar, MapPin, ExternalLink } from "lucide-react";
 
 const experiences = [
-  {
-    title: "Senior Software Developer",
-    company: "Orion Innovations",
-    project: "Holley Car Parts",
-    projectUrl: "https://www.holley.com/",
-    location: "Mumbai, India",
-    period: "Feb 2025 - Oct 2025",
-    highlights: [
-      "Enhanced and maintained holley.com car parts reselling platform with PHP, MySQL, JavaScript, jQuery",
-      "Worked as a senior team member driving technical decisions",
-      "Developed features, fixed bugs, and optimized performance of parent site as well as reseller domains"
-    ],
-    technologies: ["PHP", "Python", "MySQL", "JavaScript", "jQuery", "Docker", "AWS EC2", "S3", "RDS", "Redis"]
-  },
+  
   {
     title: "Senior Software Developer",
     company: "Future Focus Infotech",
@@ -124,7 +111,7 @@ const Experience = () => {
           <span className="text-primary font-medium text-sm uppercase tracking-wider">Career Journey</span>
           <h2 className="text-4xl md:text-5xl font-bold mt-2 mb-4">Professional Experience</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            8+ years of building scalable solutions for enterprise clients worldwide
+            8 years of building scalable solutions for enterprise clients worldwide
           </p>
         </div>
         

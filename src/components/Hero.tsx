@@ -35,7 +35,7 @@ const Hero = () => {
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed">
-            Results-driven Senior Software Engineer with <span className="text-foreground font-semibold">8+ years</span> of expertise in 
+            Results-driven Senior Software Engineer with <span className="text-foreground font-semibold">8 years</span> of expertise in 
             <span className="text-foreground font-semibold"> PHP (Laravel)</span>, 
             <span className="text-foreground font-semibold"> JavaScript</span>, and 
             <span className="text-foreground font-semibold"> SQL</span>. Adept at building scalable applications, RESTful APIs, microservices, and database management. 

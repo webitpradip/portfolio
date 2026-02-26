@@ -3,11 +3,6 @@ import { ShoppingCart, Cpu, FileCheck, Radio, Cloud, Code } from "lucide-react";
 
 const highlights = [
   {
-    icon: ShoppingCart,
-    title: "E-commerce & High-Volume Systems",
-    description: "Enhanced holley.com car parts platform. Engineered McDonald's campaign system handling 10M+ concurrent users with gamification and real-time reporting."
-  },
-  {
     icon: Cpu,
     title: "Microservices & API Development",
     description: "Developed 15+ RESTful APIs, improving integration efficiency by 30%. Led migration of monolithic applications to microservices architecture."
